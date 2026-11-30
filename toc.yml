@@ -1,7 +1,7 @@
 version: 1
 project:
   toc:
-    - file: content-example/Index.md
+    - file: content/title_page.md
     - file: content-example/Quickstart.md
       children:
         - file: content-example/firststeps.md

@@ -21,7 +21,7 @@ project:
   exclude: 
     - errorlog.md 
     - README.md
-    - content/Cheatsheet.md
+    - content-example/Cheatsheet.md
 
   # include a bibliography file for references in the project  
   bibliography:
