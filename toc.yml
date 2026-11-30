@@ -1,7 +1,7 @@
 version: 1
 project:
   toc:
-    - file: content/title_page.md
+    - file: content/title-page.md
     - file: content/user-guide/user-guide.md
       children:
         - file: content/user-guide/installation.md
@@ -15,5 +15,5 @@ project:
     - file: content/tools/tools.md
       children:
         - file: content/tools/python-code.md
-        - file: content/tools/paravies.md
+        - file: content/tools/paraview.md
         - file: content/tools/webapplication.md
