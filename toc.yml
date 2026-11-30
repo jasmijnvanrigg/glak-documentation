@@ -2,17 +2,18 @@ version: 1
 project:
   toc:
     - file: content/title_page.md
-    - file: content-example/Quickstart.md
+    - file: content/user-guide/user-guide.md
       children:
-        - file: content-example/firststeps.md
-    - file: content-example/Introduction.md
-    - file: content-example/Theory.md
-    - file: content-example/Methods.md
-    - file: content-example/Results.ipynb
-    - file: content-example/Conclusion.md
-    - title: Appendix
+        - file: content/user-guide/installation.md
+        - file: content/user-guide/quickstart.md
+    - file: content/glak-structure/glak-structure.md
       children:
-        - file: content-example/Cheatsheet.md
-        - file: content-example/math.md
-        - file: errorlog.md
-        - file: README.md
+        - file: content/glak-structure/structure-introduction.md
+        - file: content/glak-structure/structure-input.md
+        - file: content/glak-structure/structure-running.md
+        - file: content/glak-structure/structure-output.md
+    - file: content/tools/tools.md
+      children:
+        - file: content/tools/python-code.md
+        - file: content/tools/paravies.md
+        - file: content/tools/webapplication.md
