@@ -1,11 +1,11 @@
 # $env:BASE_URL = "/starterkit"
 version: 1
 project:
-  title: TU Delft's JB Starterkit
+  title: General Lattice Analysis Kernel
   # description:
-  keywords: [Jupyter Book, Open Science, TU Delft, Starterkit]
+  keywords: [Jupyter Book, Open Science, TU Delft, Documentation]
 
-  github: https://github.com/TUD-JB-OS/starterkit # change this to your own repository
+  github: https://github.com/jasmijnvanrigg/glak-documentation # change this to your own repository
   date: 2026-10-09
   thumbnail: style/thumbnail.jpg
   numbering: 

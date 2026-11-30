@@ -5,3 +5,6 @@ _build
 
 .pixi/*
 !.pixi/config.toml
+
+.vscode/
+.specstory/

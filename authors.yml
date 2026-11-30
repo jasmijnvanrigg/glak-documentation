@@ -2,8 +2,8 @@ version: 1
 project:
   
   authors:
-    - id: student
-      name: Freek Pols
+    - id: phd-student
+      name: Jasmijn van Riggelen
       affiliations:
         - tud
 
